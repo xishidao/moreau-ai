@@ -6,7 +6,7 @@ from pathlib import Path
 import fitz, docx, uuid, re, json, os, urllib.request, urllib.error
 
 BASE = Path(__file__).parent
-DATA = BASE / "data"
+DATA = Path("/tmp/law-ai-data")
 DATA.mkdir(exist_ok=True)
 app = FastAPI(title="LAW AI")
 app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
