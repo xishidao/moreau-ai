@@ -10,7 +10,7 @@
 <div class="answer" id="answer"><span class="tag">ОТВЕТ</span><span class="placeholder">Загрузи документы справа и задай вопрос — здесь появится краткий ответ с основаниями.</span></div>
 <textarea id="question" placeholder="Напиши свой вопрос... Например: какие сроки обжалования указаны в документе?"></textarea><div class="actions"><span class="hint">Enter — отправить · Shift + Enter — новая строка</span><button id="ask">Получить ответ →</button></div><div class="toast" id="message"></div></section>
 <aside class="panel"><div class="panelhead"><div><h2>Моя база</h2><div class="sub">Добавляй собственные документы</div></div><span class="pill" id="count">0</span></div>
-<label class="drop" id="drop" for="files"><div><div class="arrow">↑</div><b>Перетащи файл сюда</b><span class="sub">или нажми, чтобы выбрать</span><br><small>PDF · DOCX · TXT · MD · до 25 МБ</small></div></label><input id="files" type="file" multiple accept=".pdf,.docx,.txt,.md">
+<label class="drop" id="drop" for="files"><div><div class="arrow">↑</div><b>Перетащи файл сюда</b><span class="sub">или нажми, чтобы выбрать</span><br><small>PDF · DOCX · TXT · MD · до 4 МБ для демо</small></div></label><input id="files" type="file" multiple accept=".pdf,.docx,.txt,.md">
 <div class="docshead"><span>Загруженные документы</span><span class="sub" id="chunks">0 фрагментов</span></div><div id="docs"><div class="empty">Пока нет документов. Добавь первый файл.</div></div><div class="toast" id="uploadmsg"></div></aside></main><footer>LAW AI · Проверяй выводы ИИ по оригинальным документам</footer></div>
 <script>
 const $=id=>document.getElementById(id);let busy=false;
